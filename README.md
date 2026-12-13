@@ -15,7 +15,7 @@ Aplicación web para escribir notas y trabajar con ellas usando inteligencia art
 Servidor, en una terminal:
 
 ```bash
-git clone https://github.com/ZetaX6/Bloc-Notas-AI.git
+git clone https://github.com/Cofrade/Bloc-Notas-AI.git
 cd Bloc-Notas-AI/backend
 python3 -m venv .venv
 source .venv/bin/activate
